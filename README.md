@@ -3,7 +3,7 @@
 This repository is the official implementation of End-to-End Interrupted Sampling Repeater Jamming Countermeasure Network under Low Signal-to-Noise Ratio. 
 
 
-## Training and evaluation
+## Training and Inference
 
 ### Training
 
