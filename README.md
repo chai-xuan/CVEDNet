@@ -17,6 +17,12 @@
 </div>
 
 ## Training and Inference
+### Install
+```shell
+# Install required packages
+pip install -r requirements.txt
+```
+
 ### Training
 
 ```shell
@@ -24,7 +30,7 @@ python mat2pt.py
 python train.py --config=config/setting.yaml
 ```
 
-### Inference with Pretrained Model
+### Test
 
 ```shell
 python test1.py --config=config/setting.yaml
@@ -57,3 +63,22 @@ The magnified main lobe and side lobe are depicted below.
       <img width="40%" src="https://github.com/user-attachments/assets/07ca8621-6404-45f5-8aba-71d410866611" alt="main.pdf"></a>
   </p>
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
