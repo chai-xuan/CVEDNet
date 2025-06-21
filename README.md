@@ -12,7 +12,7 @@
 </div>
 <div style="text-align: justify;">
   <p>
-    Complex-Valued Encoder–Decoder Network (CVEDNet) is a network designed for suppressing ISRJ interference. It can directly work on complex-valued time-domain signals, achieving end-to-end radar jamming suppression. Compared to conventional methods, the effectiveness of the proposed CVEDNet was validated in terms of jamming suppression capability, echo fidelity, and detection performance indicators, especially under low SNR conditions.
+    Complex-Valued Encoder–Decoder Network (CVEDNet) is a network designed for suppressing ISRJ. It can directly work on complex-valued time-domain signals, achieving end-to-end radar jamming suppression. Compared to conventional methods, the effectiveness of the proposed CVEDNet was validated in terms of jamming suppression capability, echo fidelity, and detection performance indicators, especially under low SNR conditions.
   </p>
 </div>
 
